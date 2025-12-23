@@ -1,0 +1,56 @@
+{
+  "admins": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "1234",
+      "role": "admin",
+      "token": "ADMIN_FAKE_TOKEN_123"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "1",
+      "roomNumber": 101,
+      "capacity": 2,
+      "pricePerNight": 1500000,
+      "status": "reserved",
+      "description": "اتاق دو تخته"
+    },
+    {
+      "id": "2",
+      "roomNumber": 102,
+      "capacity": 2,
+      "pricePerNight": 1200000,
+      "status": "available",
+      "description": "اتاق دو تخته"
+    },
+    {
+      "id": "8af3",
+      "roomNumber": 444,
+      "capacity": 444,
+      "pricePerNight": 4444,
+      "status": "available",
+      "description": "اتاق جدید"
+    },
+    {
+      "id": "0799",
+      "roomNumber": 777,
+      "capacity": 777,
+      "pricePerNight": 777,
+      "status": "available",
+      "description": "اتاق جدید"
+    }
+  ],
+  "reservation": [
+    {
+      "id": "1",
+      "roomId": 101,
+      "name": "asal",
+      "email": "llasal_rll@yahoo.com",
+      "checkIn": "2025-12-23",
+      "checkOut": "2025-12-27",
+      "status": "reserved"
+    }
+  ]
+}
